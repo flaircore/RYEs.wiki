@@ -1,4 +1,5 @@
-Welcome to the RYEs wiki!
+**Rest Your Eyes!**
+
 RYEs is a browser extension that let's users convert text to speech, right at the comfort of their browsers.
 You will only need to install the extension.
 
